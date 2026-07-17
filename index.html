@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Armansyah Maulana — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <div class="logo">Arman<span>.dev</span></div>
+    <div class="navlinks">
+      <a href="#tentang">Tentang</a>
+      <a href="#pengalaman">Pengalaman</a>
+      <a href="#skill">Skill</a>
+      <a href="#project">Project</a>
+      <a href="#kontak">Kontak</a>
+    </div>
+    <button id="themeToggle" class="theme-toggle" aria-label="Ganti tema terang/gelap">☾</button>
+  </div>
+</nav>
+
+<div class="wrap">
+  <header>
+    <div class="eyebrow">status: sedang belajar, terbuka untuk kerja</div>
+
+    <div class="terminal">
+      <div class="term-bar">
+        <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+        <span class="term-title">zsh — ~/arman</span>
+      </div>
+      <div class="term-body" id="termBody"></div>
+    </div>
+
+    <h1>Mahasiswa Teknik Informatika, <em>minat terhadap Data Analyst</em>.</h1>
+    <p class="sub">Semester 7 di UIN Malang, sedang fokus mengasah skill data analytics lewat project-project kecil yang beneran dipakai.</p>
+
+    <div class="cta-row">
+      <a href="#project" class="btn primary">Lihat project →</a>
+      <a href="#kontak" class="btn ghost">Hubungi saya</a>
+    </div>
+  </header>
+
+  <section id="tentang" class="reveal">
+    <div class="section-head">
+      <span class="section-tag">01</span>
+      <h2>Tentang</h2>
+    </div>
+    <p style="color:var(--paper-dim); max-width:600px; font-size:15px;">
+      Saya merupakan mahasiswa yang berkuliah di UIN Malang, jurusan Teknik Informatika, semester 7.
+      Saya memiliki ketertarikan terhadap bidang Data Analyst dengan level skill Intermediate.
+      Website ini dibuat sebagai bagian dari portofolio saya di GitHub.
+    </p>
+  </section>
+
+  <section id="pengalaman" class="reveal">
+    <div class="section-head">
+      <span class="section-tag">02</span>
+      <h2>Pengalaman</h2>
+    </div>
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-content">
+          <span class="tl-date">2025 — sekarang</span>
+          <h3>Asisten Lab</h3>
+          <p>UIN Malang - membantu dosen untuk memberikan tentang praktikum kepada mahasiswa.</p>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-content">
+          <span class="tl-date">tahun</span>
+          <h3>Sebagai</h3>
+          <p>Kegiatan</p>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-content">
+          <span class="tl-date">tahun</span>
+          <h3>Peran</h3>
+          <p>Kegiatan</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pendidikan" class="reveal">
+    <div class="section-head">
+      <span class="section-tag">03</span>
+      <h2>Sertifikat</h2>
+    </div>
+    <div class="grid3">
+      <div class="card cert">
+        <span class="tag">June 25, 2026</span>
+        <h3>CERTIFIED DATA ANALYST
+            USING MICROSOFT EXCEL</h3>
+        <p>IBLU Academy</p>
+      </div>
+      <div class="card cert">
+        <span class="tag">18 Desember, 2025</span>
+        <h3>DATA STRUCTURE PRACTICUM</h3>
+        <p>Universitas Islam Negeri Maulana Malik Ibrahim Malang</p>
+      </div>
+      <div class="card cert">
+        <span class="tag">tahun</span>
+        <h3>Nama Sertifikat C</h3>
+        <p>Penerbit / platform sertifikat.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skill" class="reveal">
+    <div class="section-head">
+      <span class="section-tag">04</span>
+      <h2>Skill</h2>
+    </div>
+    <div class="grid3">
+      <div class="card">
+        <span class="tag">produktivitas</span>
+        <h3>Microsoft Excel</h3>
+        <p>Level : Intermediate.</p>
+        <div class="bar-track"><div class="bar-fill" style="width:60%"></div></div>
+      </div>
+      <div class="card">
+        <span class="tag">game editor</span>
+        <h3>Unity Engine</h3>
+        <p>Level : Intermediate</p>
+        <div class="bar-track"><div class="bar-fill" style="width:70%"></div></div>
+      </div>
+      <div class="card">
+        <span class="tag">website</span>
+        <h3>Flutter</h3>
+        <p>Level : Intermediate</p>
+        <div class="bar-track"><div class="bar-fill" style="width:70%"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="project" class="reveal">
+    <div class="section-head">
+      <span class="section-tag">05</span>
+      <h2>Project</h2>
+    </div>
+    <div class="projects">
+      <div class="proj">
+        <div>
+          <h3>Nama Project 1</h3>
+          <p>Deskripsi</p>
+          <div class="stack">stack: tulis di sini</div>
+          <div class="proj-links">
+            <a href="#" class="proj-link">↗ demo</a>
+            <a href="#" class="proj-link">↗ repo</a>
+          </div>
+        </div>
+        <span class="proj-status">selesai</span>
+      </div>
+      <div class="proj">
+        <div>
+          <h3>Nama Project 2</h3>
+          <p>Deskripsi</p>
+          <div class="stack">stack: tulis di sini</div>
+          <div class="proj-links">
+            <a href="#" class="proj-link">↗ demo</a>
+            <a href="#" class="proj-link">↗ repo</a>
+          </div>
+        </div>
+        <span class="proj-status">dalam proses</span>
+      </div>
+      <div class="proj">
+        <div>
+          <h3>Nama Project 3</h3>
+          <p>Deskripsi</p>
+          <div class="stack">stack: tulis di sini</div>
+          <div class="proj-links">
+            <a href="#" class="proj-link">↗ demo</a>
+            <a href="#" class="proj-link">↗ repo</a>
+          </div>
+        </div>
+        <span class="proj-status">rencana</span>
+      </div>
+    </div>
+  </section>
+
+  <footer id="kontak">
+    <p><a href="mailto:armansyahmaulana11@gmail.com" class="footer-link">armansyahmaulana11@gmail.com</a> · <a href="https://github.com/arman31" class="footer-link" target="_blank" rel="noopener">github.com/arman31</a></p>
+  </footer>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
